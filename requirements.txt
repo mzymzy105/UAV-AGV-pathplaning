@@ -1,0 +1,6 @@
+numpy>=1.21.0
+matplotlib>=3.5.0
+scipy>=1.7.0
+networkx>=2.6.0
+pygame>=2.1.0
+typing-extensions>=4.0.0
